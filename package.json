@@ -18,11 +18,11 @@
     "clsx": "^1.1.1",
     "clx": "^1.0.0",
     "date-fns": "^2.19.0",
-    "firebase": "^7.24.0",
+    "firebase": "^10.9.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
     "react-router-dom": "^5.2.0",
-    "react-scripts": "3.4.3"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "react-scripts start",
